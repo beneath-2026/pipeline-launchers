@@ -30,7 +30,7 @@ values you fill in for your machine/studio:
 - `RP_USER` / `RP_PASSWORD` / `RP_SERVER` — RenderPal farm credentials, set in
   `houdini.bat`, `nuke.bat` and `hythonSetup.bat`. The farm submitters read them from the
   environment: the HDA in [houdini-tools](https://github.com/beneath-2026/houdini-tools)
-  and the Blender/Nuke plugins in [commons](https://github.com/beneath-2026/commons).
+  and the Blender/Nuke plugins in [commons](https://github.com/beneath-2026/tikCommons).
   **Never commit real credentials.**
 
 The Houdini launchers reference the `hsite/` third-party setup (ZibraVDB, Axiom) described
